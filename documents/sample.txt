@@ -1,0 +1,5 @@
+Java is a programming language.
+Java supports inheritance.
+Java supports polymorphism.
+Java uses JVM.
+Java supports encapsulation.

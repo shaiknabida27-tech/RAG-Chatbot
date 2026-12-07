@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+env/
+
+# API Keys and Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector Database
+chroma_db/
+vectorstore/
+chroma/
+
+# IDE Settings
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated FAISS files
+faiss.index
+chunks.json
